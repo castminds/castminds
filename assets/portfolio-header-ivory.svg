@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title description">
+  <title id="title">Hi, my name is Carli!</title>
+  <desc id="description">CAST Minds. AI Education and Enablement. Human-Centered AI Adoption. White editorial banner with ivory and cream accents featuring the formal logic inference modus ponens.</desc>
+  <rect x="1" y="1" width="1078" height="298" fill="#FFFFFF" stroke="#E8E0D4" stroke-width="2"/>
+  <path d="M1 1H1080" stroke="#DED1B7" stroke-width="4"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#29251F">
+    <rect x="55" y="34" width="14" height="14" fill="#D9C9AB"/>
+    <text x="81" y="49" font-size="19" font-weight="700" letter-spacing="3.2">CAST MINDS</text>
+    <text x="53" y="137" font-size="44" letter-spacing="-1.1">Hi, my name is <tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="72" letter-spacing="-2.6">Carli!</tspan></text>
+    <path d="M55 164h526" stroke="#D8CBB3" stroke-width="2"/>
+    <text x="55" y="207" font-size="25" font-weight="700" letter-spacing="-0.3">AI Education &amp; Enablement</text>
+    <text x="55" y="240" font-size="23" fill="#5C5548">Human-Centered AI Adoption</text>
+  </g>
+  <g>
+    <rect x="741" y="34" width="296" height="232" fill="#F8F4E9"/>
+    <path d="M741 34h296" stroke="#D9C8A8" stroke-width="3"/>
+    <text x="889" y="62" text-anchor="middle" fill="#77664A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.7">MODUS PONENS</text>
+    <g font-family="Georgia, 'Times New Roman', serif" fill="#29251F" font-size="36" text-anchor="middle">
+      <text x="889" y="109"><tspan font-style="italic">P</tspan><tspan> → </tspan><tspan font-style="italic">Q</tspan></text>
+      <text x="889" y="150" font-style="italic">P</text>
+      <path d="M807 173h164" stroke="#95866F" stroke-width="1.5"/>
+      <rect x="827" y="185" width="124" height="58" fill="#EFE3CA"/>
+      <text x="889" y="226" font-size="39"><tspan>∴ </tspan><tspan font-style="italic">Q</tspan></text>
+    </g>
+  </g>
+</svg>
+
