@@ -87,11 +87,7 @@ learning, productivity, and human agency
             media="(prefers-color-scheme: dark)"
             srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/dark/ollama.png"
         >
-        <img
-            src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/ollama.png"
-            alt="Ollama" title="Ollama" width="28" height="28"
-        >
-    </picture>
+       
 </p>
 
 <!-- Workspace tools -->
@@ -122,6 +118,12 @@ learning, productivity, and human agency
         src="https://raw.githubusercontent.com/gnachman/iTerm2/master/images/AppIcon.png"
         alt="iTerm2" title="iTerm2" width="28" height="28"
     >
+     <img
+            src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/ollama.png"
+            alt="Ollama" title="Ollama" width="28" height="28"
+        >
+    </picture>
+    
 </p>
 
 ## Questions I Can't Stop Asking
