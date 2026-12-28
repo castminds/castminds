@@ -13,6 +13,25 @@ Through CAST Minds, I design AI learning experiences, build interactive
 prototypes, and break down technical concepts into something people can actually
 use.
 
+## Selected Work
+
+**[AI Assistants at Work](https://castminds-corporate-workshop.netlify.app)**:
+A 90-minute workshop that teaches nontechnical employees to use AI assistants,
+with slides, handouts, a facilitator guide, and an evaluation plan.
+[See the code](https://github.com/castminds/corporate-workshop)
+
+**[Working with Agents](https://working-with-agents.netlify.app)**:
+A test of whether AI agents ask before they act. It has 60 written scenarios
+and a pretend office where a real model uses an inbox and calendar.
+[See the code](https://github.com/castminds/working-with-agents-evals)
+
+**Little Learning Club**: Two sets of early-learning games with recorded
+narration and hints instead of scores.
+[Play Discovery](https://cast-minds-discovery.netlify.app)
+([code](https://github.com/castminds/llc-discovery)) or
+[Early Explorers](https://cast-minds-explorers.netlify.app)
+([code](https://github.com/castminds/llc-explorers))
+
 ## My Focus Lab
 
 **AI literacy & enablement:** Making AI accessible and developing practical
@@ -87,7 +106,11 @@ learning, productivity, and human agency
             media="(prefers-color-scheme: dark)"
             srcset="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/dark/ollama.png"
         >
-       
+        <img
+            src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/ollama.png"
+            alt="Ollama" title="Ollama" width="28" height="28"
+        >
+    </picture>
 </p>
 
 <!-- Workspace tools -->
@@ -118,12 +141,6 @@ learning, productivity, and human agency
         src="https://raw.githubusercontent.com/gnachman/iTerm2/master/images/AppIcon.png"
         alt="iTerm2" title="iTerm2" width="28" height="28"
     >
-     <img
-            src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-png/light/ollama.png"
-            alt="Ollama" title="Ollama" width="28" height="28"
-        >
-    </picture>
-    
 </p>
 
 ## Questions I Can't Stop Asking
